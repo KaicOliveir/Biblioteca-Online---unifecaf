@@ -1,0 +1,174 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Cores base sugeridas da UniFECAF */
+:root {
+    --cor-principal: #1E3A8A; /* azul escuro */
+    --cor-secundaria: #F7941D; /* laranja */
+    --cor-fundo: #F5F5F5;
+    --cor-texto: #333;
+}
+
+/* Corpo */
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
+
+/* Cabeçalho */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: var(--cor-principal);
+    color: #fff;
+}
+
+header .logo h1 {
+    font-size: 1.5rem;
+    margin-left: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: var(--cor-secundaria);
+}
+
+/* Banner */
+.banner {
+    text-align: center;
+    padding: 100px 20px;
+    background-image: url(biblioteca.jpg);
+    background-color: var(--cor-secundaria);
+    color: #ffffff;
+    
+}
+
+.banner h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px rgba(20, 20, 20, 0.5)
+}
+
+.banner p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    /* text-shadow: 2px 2px 5px rgba(20, 20, 20, 0.5) */
+}
+
+.banner .btn {
+    background-color: var(--cor-principal);
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.banner .btn:hover {
+    background-color: #14266e;
+}
+
+/* Livros */
+.livros {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.livros-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.livro {
+    background-color: #fff;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.livro img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* Sobre */
+.sobre {
+    padding: 50px 50px;
+    background-color: #F7941D;
+    text-align: center;
+    font-size: 1.8em;
+}
+.sobre p{
+    color: #F5F5F5
+}
+
+.sobre h2{
+    color: #F5F5F5
+}
+
+/* Contato */
+.contato {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.contato form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.contato input, .contato textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.contato button {
+    background-color: var(--cor-principal);
+    color: #fff;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.contato button:hover {
+    background-color: #14266e;
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--cor-principal);
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
